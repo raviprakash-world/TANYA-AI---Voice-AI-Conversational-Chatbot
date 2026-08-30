@@ -78,7 +78,7 @@ Before running this project, ensure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/voice-ai-chatbot.git
+git clone https://github.com/raviprakash-world/TANYA-AI---Voice-AI-Conversational-Chatbot
 cd voice-ai-chatbot
 ```
 
