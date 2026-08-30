@@ -1,0 +1,10 @@
+{
+  "name": "Voice AI Conversational Chatbot",
+  "description": "Real-time interactive voice & text conversational AI chatbot powered by Gemini with speech recognition and natural text-to-speech audio synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
